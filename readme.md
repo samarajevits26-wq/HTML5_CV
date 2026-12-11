@@ -6,3 +6,4 @@
 - ülesanne 3 [x]
 - ülesanne 4 [x]
 - ülesanne 5 [x]
+- ülesanne 6 [x]
